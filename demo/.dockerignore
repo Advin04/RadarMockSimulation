@@ -1,0 +1,8 @@
+.env
+.env.*
+target/
+.mvn/
+.settings/
+.classpath
+.project
+.git/

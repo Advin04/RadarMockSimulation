@@ -1,0 +1,36 @@
+# Environment files & secrets (never commit .env)
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+*.local
+
+# Java / Maven
+target/
+**/target/
+*.jar
+*.war
+
+# IDE & tool metadata
+.freebuff/
+.idea/
+*.iml
+.DS_Store
+*.log
